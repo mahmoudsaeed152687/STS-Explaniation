@@ -4,13 +4,13 @@ Trusted policy json:
 {
   "Version": "2012-10-17",
   "Statement": [
-      {
-          "Effect": "Allow",
-          "Principal": {
-              "AWS": "arn:aws:iam::AccountID:root"
-          },
-          "Action": "sts:AssumeRole"
-      }
+    {
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "arn:aws:iam::ACCOUNT_ID:root"
+      },
+      "Action": "sts:AssumeRole"
+    }
   ]
 }
 
@@ -24,7 +24,7 @@ Assume Role Policy:
         "sts:AssumeRole"
       ],
       "Effect": "Allow",
-      "Resource": "write the arn related to role u created as explained"
+      "Resource": "arn:aws:iam::ACCOUNT_ID:role/ROLE_NAME"
     }
   ]
 }
